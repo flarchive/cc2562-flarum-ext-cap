@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit && tsc -p tsconfig.admin.json --noEmit",
+    "build": "tsc && tsc -p tsconfig.admin.json"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

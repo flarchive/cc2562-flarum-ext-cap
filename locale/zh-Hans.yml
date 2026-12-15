@@ -1,0 +1,50 @@
+cc2562-cap:
+  admin:
+    settings:
+      api_endpoint_label: Cap API 地址（含 Site Key）
+      api_endpoint_help: "填写你的 Cap 实例完整接口地址（例如 https://cap.example.com/你的SiteKey/）。未填写 API 地址或密钥时所有验证自动跳过，防止误锁后台。"
+      secret_key_label: Cap Secret Key（服务端密钥）
+      secret_key_help: 仅保存在服务端用于请求 /siteverify 校验，绝不会暴露给浏览器。
+      widget_script_url_label: Cap Widget 脚本地址
+      widget_script_url_help: 默认使用 jsDelivr（https://cdn.jsdelivr.net/npm/cap-widget），也可改为自建 Cap 实例地址。
+      floating_script_url_label: Cap 浮动模式脚本地址
+      floating_script_url_help: 用于发帖、编辑与搜索时的浮动验证（默认 https://cdn.jsdelivr.net/npm/cap-widget/cap-floating.min.js）。
+      enable_login_label: 开启登录验证（普通模式）
+      enable_login_help: 登录弹窗内显示 Cap 验证框，校验通过后允许登录。
+      enable_register_label: 开启注册验证（普通模式）
+      enable_register_help: 注册弹窗内显示 Cap 验证框，校验通过后允许注册。
+      enable_post_label: 开启发帖 / 回复 / 编辑验证（浮动模式）
+      enable_post_help: 发布新讨论、回复或编辑帖子正文时自动弹出 Cap 浮动验证。
+      enable_search_label: 开启搜索帖子验证（浮动模式）
+      enable_search_help: 搜索讨论或回复时自动弹出 Cap 浮动验证，防止高频爬虫搜索。
+      bypass_admin_label: 管理员免验证（发帖 / 编辑 / 搜索）
+      bypass_admin_help: 开启后管理员在发帖、编辑和搜索时跳过 Cap 浮动验证（登录/注册仍按上方开关生效）。
+      enable_account_protection_label: 开启 capd 账号风控保护（Account Protection）
+      enable_account_protection_help: 登录与注册校验 /siteverify 时附带账号事件信息，并在认证后向 /report 上报成功/失败结果（需你的 capd 服务端已开启 Accounts 模块）。
+      hash_account_identifier_label: 上报前对账号标识做 SHA-256 脱敏哈希（推荐）
+      hash_account_identifier_help: 开启后仅向 capd 上报单向哈希值，不传输明文邮箱或用户名，更保护用户隐私。
+      challenge_action_label: capd 返回「要求二次验证（challenge）」时的处理策略
+      challenge_action_help: "选择遇到高风险 challenge 裁决时的动作：放行观察、发送 6 位邮箱验证码二次确认（需已配好 Flarum SMTP 发信）、或直接拦截。"
+      challenge_action_allow: 仅记录放行（观察模式）
+      challenge_action_email_otp: 发送 6 位邮箱验证码二次确认
+      challenge_action_block: 直接拦截
+  forum:
+    please_verify: 请先完成人机验证后再提交。
+    verify_failed: 人机验证未通过或已过期，请重新验证后再试。
+    account_risk_blocked: 当前登录或注册存在异常安全风险，已被系统拦截，请稍后再试或联系管理员。
+    otp_title: 安全二次验证
+    otp_desc: "检测到本次登录存在安全风险，我们已向你的注册邮箱发送了 6 位数字验证码（10 分钟内有效），请输入验证码完成登录："
+    otp_sent: 已向注册邮箱发送 6 位安全验证码，请查收并输入。
+    otp_submit: 验证并登录
+    otp_incomplete: 请输入完整的 6 位数字验证码。
+    otp_invalid: 邮箱验证码无效、已过期或尝试次数过多，请重新登录再试。
+    floating_post_title: 发布前请完成安全验证
+    floating_search_title: 搜索前请完成安全验证
+    cancel: 取消
+    widget_initial: 点击进行人机验证
+    widget_verifying: 正在验证…
+    widget_solved: 验证通过
+    widget_error: 验证失败，请重试
+  email:
+    otp_subject: "[{forumTitle}] 登录安全验证码"
+    otp_body: "你好，\n\n系统检测到你正在登录 {forumTitle}，本次安全验证码为：{code}\n\n验证码 {minutes} 分钟内有效，请勿泄露给他人。如非本人操作，请尽快修改密码。"

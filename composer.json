@@ -1,0 +1,46 @@
+{
+    "name": "cc2562/flarum-ext-cap",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "description": "Open-source, privacy-friendly Cap (trycap.dev) CAPTCHA and capd Account Protection extension for Flarum 2.0.",
+    "keywords": [
+        "flarum",
+        "flarum-extension",
+        "captcha",
+        "cap",
+        "capd",
+        "security",
+        "turnstile-alternative"
+    ],
+    "homepage": "https://github.com/cc2562/flarum-ext-cap",
+    "support": {
+        "issues": "https://github.com/cc2562/flarum-ext-cap/issues",
+        "source": "https://github.com/cc2562/flarum-ext-cap"
+    },
+    "authors": [
+        {
+            "name": "cc2562",
+            "homepage": "https://github.com/cc2562"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "flarum/core": "^2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cc2562\\Cap\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Cap CAPTCHA",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-shield-alt",
+                "backgroundColor": "#2b8a3e",
+                "color": "#ffffff"
+            }
+        }
+    }
+}

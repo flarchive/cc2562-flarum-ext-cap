@@ -1,0 +1,122 @@
+// Cap 验证码（普通模式 + 浮动模式）样式，自动适配浅色与深色主题
+.RiceCap-field {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+  margin-bottom: 12px;
+
+  cap-widget {
+    --cap-background: var(--control-bg);
+    --cap-border-color: var(--xd-border, rgba(128, 128, 128, 0.22));
+    --cap-border-radius: var(--border-radius, 10px);
+    --cap-color: var(--text-color);
+    --cap-checkbox-background: var(--body-bg);
+    --cap-checkbox-border: 1px solid var(--muted-color);
+    max-width: 100%;
+  }
+}
+
+.RiceCapFloating-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1090;
+  background: var(--overlay-bg, rgba(15, 18, 32, 0.35));
+  backdrop-filter: blur(2px);
+}
+
+.RiceCapFloating-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1091;
+  width: min(320px, calc(100vw - 24px));
+  padding: 14px 16px 16px;
+  border-radius: var(--xd-radius-card, 14px);
+  background: var(--xd-surface, var(--body-bg));
+  border: 1px solid var(--xd-border, rgba(128, 128, 128, 0.22));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+
+  &.RiceCapFloating-panel--anchored {
+    transform: none;
+  }
+
+  cap-widget {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: static !important;
+    margin: 0 auto;
+    --cap-background: var(--control-bg);
+    --cap-border-color: var(--xd-border, rgba(128, 128, 128, 0.22));
+    --cap-border-radius: var(--border-radius, 10px);
+    --cap-color: var(--text-color);
+  }
+}
+
+.RiceCapFloating-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.RiceCapFloating-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+.RiceCapFloating-close {
+  border: 0;
+  background: transparent;
+  color: var(--muted-color);
+  font-size: 20px;
+  line-height: 1;
+  padding: 2px 6px;
+  cursor: pointer;
+  border-radius: 6px;
+
+  &:hover {
+    background: var(--control-bg);
+    color: var(--heading-color);
+  }
+}
+
+.RiceCapFloating-trigger {
+  display: none !important;
+}
+
+.RiceCapOtp-inline {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: var(--border-radius, 10px);
+  background: var(--control-bg);
+  border: 1px solid var(--xd-border, rgba(128, 128, 128, 0.22));
+  text-align: left;
+
+  .RiceCapOtp-label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-bottom: 4px;
+  }
+
+  .RiceCapOtp-desc {
+    margin: 0 0 10px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted-color);
+  }
+
+  .RiceCapOtp-input {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.42em;
+    padding-inline-start: 0.42em;
+    height: 46px;
+    background: var(--body-bg);
+  }
+}
