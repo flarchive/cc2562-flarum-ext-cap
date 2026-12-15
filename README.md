@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of cc2562/flarum-ext-cap.** Not for installation: use [Packagist](https://packagist.org/packages/cc2562/flarum-ext-cap) or the [upstream repository](https://github.com/cc2562/flarum-ext-cap).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/cc2562-flarum-ext-cap/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0.0`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/cc2562-flarum-ext-cap/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-15 | `^2.0.0` | [Browse](https://github.com/flarchive/cc2562-flarum-ext-cap/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/cc2562-flarum-ext-cap.json](https://github.com/flarchive/archive-index/blob/main/packages/cc2562-flarum-ext-cap.json)
 
